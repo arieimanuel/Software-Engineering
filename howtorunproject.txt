@@ -1,0 +1,3 @@
+file sql di sana diimport dulu ke database (MySQL)
+jalankan node i di folder frontend dan backend untuk menginstall semua dependency yang dibutuhkan
+jalankan npm run dev di folder frontend dan backend
